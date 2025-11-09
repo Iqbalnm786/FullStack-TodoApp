@@ -1,0 +1,24 @@
+# Node modules
+frontend/node_modules/
+
+# Python cache
+backend/__pycache__/
+
+# Environment files
+.env
+
+# Build folders
+frontend/build/
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# VSCode and IDE settings
+.vscode/
+.idea/
+
+# OS-specific
+*.pyc
+__pycache__/
